@@ -55,10 +55,11 @@ $wingetApps = @(
     "Microsoft.DotNet.Framework.DeveloperPack_4 -v 4.6.2",
     "Microsoft.DotNet.Framework.DeveloperPack_4 -v 4.7.2",
     "Microsoft.DotNet.Framework.DeveloperPack_4",
+    "astral-sh.uv",
     "Microsoft.PowerToys",
     "Docker.DockerDesktop"
 )
-$chocoApps = @("vscredist140","llvm", "git", "curl", "powershell-core", "microsoft-windows-terminal","ffmpeg","k-litecodecpackfull","audacity","obs-studio","7zip","libreoffice-fresh")
+$chocoApps = @("vscredist140","llvm","nodejs --version=`"24.14.1`"", "git", "curl", "powershell-core", "microsoft-windows-terminal","ffmpeg","k-litecodecpackfull","audacity","obs-studio","7zip","libreoffice-fresh")
 $scoopApps = @("luajit", "luarocks", "fd", "ripgrep", "neovim")
 
 # --- INSTALLATION PHASE ---
