@@ -21,6 +21,7 @@ if (!(Get-Command winget -ErrorAction SilentlyContinue)) {
     Invoke-WebRequest -Uri $downloadUrl -OutFile "Setup.msixbundle" -UseBasicParsing
     Add-AppxPackage -Path "Setup.msixbundle"
     Remove-Item "Setup.msixbundle"
+    Refresh-Env
 }
 
 # 3. Enable WSL & Virtual Machine Platform (Modern Method)
