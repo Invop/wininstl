@@ -49,11 +49,16 @@ if (!(Get-Command scoop -ErrorAction SilentlyContinue)) {
 
 # 6. Install Applications
 $wingetApps = @(
+    "Microsoft.VisualStudio.Community",
     "Microsoft.VisualStudioCode",
+    "Microsoft.DotNet.SDK.10",
+    "Microsoft.DotNet.Framework.DeveloperPack_4 -v 4.6.2",
+    "Microsoft.DotNet.Framework.DeveloperPack_4 -v 4.7.2",
+    "Microsoft.DotNet.Framework.DeveloperPack_4",
     "Microsoft.PowerToys",
     "Docker.DockerDesktop"
 )
-$chocoApps = @("git", "curl", "powershell-core", "microsoft-windows-terminal")
+$chocoApps = @("vscredist140","llvm", "git", "curl", "powershell-core", "microsoft-windows-terminal","ffmpeg","k-litecodecpackfull","audacity","obs-studio","7zip","libreoffice-fresh")
 $scoopApps = @("luajit", "luarocks", "fd", "ripgrep", "neovim")
 
 # --- INSTALLATION PHASE ---
